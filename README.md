@@ -19,7 +19,7 @@ patch -l -p1 --dry-run < expandtab.patch
 patch -l -p1 < expandtab.patch
 ```
 
-Build it (Testet only on x86_64 Debian/Devuan and arm64 NetBSD)
+Build it (Testet only on x86_64 Debian/Devuan ans arm64 NetBSD)
 
 On Debian/Devuan
 ```
@@ -49,3 +49,10 @@ vi
 ```
 
 Add `set expandtab` to your .exrc
+
+To get rid off the A,B,C,D by cursor keys in insert mode try this:
+`printf 'set timeout\nmap! \033OA \033ka\nmap! \033OB \033ja\nmap! \033OC \033la\nmap! \033OD \033i\n' >> ~/.exrc`
+
+or this
+
+`printf 'set timeout\nmap! \033[A \033ka\nmap! \033[B \033ja\nmap! \033[C \033la\nmap! \033[D \033i\n' >> ~/.exrc`
