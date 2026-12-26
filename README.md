@@ -48,4 +48,4 @@ vi
 :set all 
 ```
 
-Add `set expandtab` in your .exrc
+Add `set expandtab` to your .exrc
