@@ -19,7 +19,7 @@ patch -l -p1 --dry-run < expandtab.patch
 patch -l -p1 < expandtab.patch
 ```
 
-Build it (Testet only on x86_64 Debian/Devuan ans arm64 NetBSD)
+Build it (Testet only on x86_64 Debian/Devuan and arm64 NetBSD)
 
 On Debian/Devuan
 ```
